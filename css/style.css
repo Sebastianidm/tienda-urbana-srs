@@ -1,0 +1,146 @@
+:root {
+    /* Paleta de colores */
+    --color-primario: #d9aab7; /* Un rosa pálido/urbano */
+    --color-secundario: #4a4a4a; /* Gris oscuro para texto */
+    --color-acento: #a67c8b;   /* Un rosa más oscuro */
+    --color-fondo: #fdfdfd;
+    --color-fondo-sec: #f4f4f4; /* Para secciones grises */
+}
+
+/* reseteo para un mejor control de cajas */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Tipografía moderna */
+    line-height: 1.6;
+    background-color: var(--color-fondo);
+    color: var(--color-secundario);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el contenido */
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-acento);
+}
+
+/* Estilos del header*/
+.main-header {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 1rem 0;
+    position: sticky; /* Header fijo */
+    top: 0;
+    z-index: 100;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header .logo a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-secundario);
+}
+
+.main-nav ul {
+    display: flex;
+}
+
+.main-nav ul li {
+    margin-left: 1.5rem;
+}
+
+.main-nav ul li a {
+    font-weight: 600;
+    color: var(--color-secundario);
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+    color: var(--color-primario);
+}
+
+.header-icons a {
+    margin-left: 1rem;
+    font-weight: 600;
+}
+
+/* estilos del hero banner */
+.hero-banner {
+    background-color: var(--color-primario); 
+    color: #fff;
+    padding: 6rem 0;
+    text-align: center;
+}
+
+.hero-banner h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--color-secundario);
+}
+
+.hero-banner p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: var(--color-secundario);
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--color-acento);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-secundario);
+}
+
+/* estilos de la sección de información */
+.info-section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.info-section.gray-bg {
+    background-color: var(--color-fondo-sec);
+}
+
+.info-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--color-acento);
+}
+
+/* estilos del Footer */
+.main-footer {
+    background-color: var(--color-secundario);
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
